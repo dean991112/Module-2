@@ -1,0 +1,32 @@
+{
+  "network": {
+    "items": [
+      {"id":1,"label":"東涌","x":0.2818,"y":-1.1971,"cluster":3,"weights":{"Occurrences":22},"description":"下嶺皮村｜出現 22 次"},
+      {"id":2,"label":"神位","x":0.2818,"y":1.4029,"cluster":1,"weights":{"Occurrences":21},"description":"下嶺皮村｜出現 21 次"},
+      {"id":3,"label":"大王爺","x":0.2596,"y":1.7506,"cluster":1,"weights":{"Occurrences":19},"description":"下嶺皮村｜出現 19 次"},
+      {"id":4,"label":"侯王","x":-0.1292,"y":2.0286,"cluster":1,"weights":{"Occurrences":19},"description":"下嶺皮村｜出現 19 次"},
+      {"id":5,"label":"下嶺皮","x":-1.0182,"y":0.1029,"cluster":4,"weights":{"Occurrences":18},"description":"下嶺皮村｜出現 18 次"},
+      {"id":6,"label":"女兒","x":1.5818,"y":0.1029,"cluster":2,"weights":{"Occurrences":16},"description":"下嶺皮村｜出現 16 次"},
+      {"id":7,"label":"上香","x":-0.23,"y":1.4926,"cluster":1,"weights":{"Occurrences":15},"description":"下嶺皮村｜出現 15 次"},
+      {"id":8,"label":"兒子","x":1.3898,"y":0.5122,"cluster":2,"weights":{"Occurrences":14},"description":"下嶺皮村｜出現 14 次"},
+      {"id":9,"label":"侯王廟","x":-0.52,"y":1.2995,"cluster":1,"weights":{"Occurrences":14},"description":"下嶺皮村｜出現 14 次"},
+      {"id":10,"label":"原居民","x":0.7327,"y":0.4751,"cluster":2,"weights":{"Occurrences":14},"description":"下嶺皮村｜出現 14 次"},
+      {"id":11,"label":"祖先","x":-0.5664,"y":0.8238,"cluster":1,"weights":{"Occurrences":9},"description":"下嶺皮村｜出現 9 次"},
+      {"id":12,"label":"香港","x":-0.4885,"y":-1.4783,"cluster":3,"weights":{"Occurrences":9},"description":"下嶺皮村｜出現 9 次"},
+      {"id":13,"label":"男孫","x":1.0182,"y":-0.1029,"cluster":2,"weights":{"Occurrences":7},"description":"下嶺皮村｜出現 7 次"},
+      {"id":14,"label":"祭祖","x":-0.0518,"y":1.0045,"cluster":1,"weights":{"Occurrences":6},"description":"下嶺皮村｜出現 6 次"},
+      {"id":15,"label":"伯公","x":0.2604,"y":0.8499,"cluster":1,"weights":{"Occurrences":4},"description":"下嶺皮村｜出現 4 次"},
+      {"id":16,"label":"地主","x":0.6956,"y":1.0476,"cluster":1,"weights":{"Occurrences":3},"description":"下嶺皮村｜出現 3 次"},
+      {"id":17,"label":"滿月","x":1.2102,"y":-0.5122,"cluster":2,"weights":{"Occurrences":2},"description":"下嶺皮村｜出現 2 次"},
+      {"id":18,"label":"擺酒","x":1.8673,"y":-0.4751,"cluster":2,"weights":{"Occurrences":2},"description":"下嶺皮村｜出現 2 次"}
+    ],
+    "links": [
+      {"source_id":4,"target_id":2,"strength":12.0},{"source_id":8,"target_id":6,"strength":10.0},{"source_id":10,"target_id":1,"strength":9.5},{"source_id":3,"target_id":2,"strength":6.5},{"source_id":8,"target_id":1,"strength":5.5},{"source_id":5,"target_id":3,"strength":5.0},{"source_id":11,"target_id":2,"strength":4.5},{"source_id":7,"target_id":11,"strength":4.5},{"source_id":8,"target_id":17,"strength":4.0},{"source_id":8,"target_id":18,"strength":4.0},{"source_id":18,"target_id":17,"strength":4.0},{"source_id":1,"target_id":13,"strength":4.0},{"source_id":15,"target_id":16,"strength":4.0},{"source_id":4,"target_id":1,"strength":4.0},{"source_id":6,"target_id":1,"strength":3.5},{"source_id":5,"target_id":2,"strength":3.5},{"source_id":7,"target_id":3,"strength":3.5},{"source_id":8,"target_id":13,"strength":3.0},{"source_id":1,"target_id":12,"strength":3.0},{"source_id":7,"target_id":9,"strength":3.0},{"source_id":4,"target_id":9,"strength":3.0},{"source_id":8,"target_id":12,"strength":2.5},{"source_id":7,"target_id":5,"strength":2.5},{"source_id":7,"target_id":2,"strength":2.5},{"source_id":1,"target_id":11,"strength":2.5},{"source_id":17,"target_id":12,"strength":2.0},{"source_id":18,"target_id":12,"strength":2.0},{"source_id":8,"target_id":10,"strength":2.0},{"source_id":6,"target_id":13,"strength":2.0},{"source_id":10,"target_id":13,"strength":2.0},{"source_id":10,"target_id":6,"strength":2.0},{"source_id":15,"target_id":3,"strength":2.0},{"source_id":11,"target_id":14,"strength":2.0},{"source_id":8,"target_id":11,"strength":2.0},{"source_id":5,"target_id":4,"strength":2.0},{"source_id":6,"target_id":12,"strength":2.0},{"source_id":16,"target_id":11,"strength":2.0},{"source_id":9,"target_id":14,"strength":1.5},{"source_id":5,"target_id":8,"strength":1.0},{"source_id":8,"target_id":14,"strength":1.0},{"source_id":17,"target_id":14,"strength":1.0},{"source_id":18,"target_id":14,"strength":1.0},{"source_id":1,"target_id":2,"strength":1.0},{"source_id":9,"target_id":2,"strength":1.0},{"source_id":14,"target_id":12,"strength":0.5},{"source_id":5,"target_id":6,"strength":0.5},{"source_id":9,"target_id":8,"strength":0.5},{"source_id":9,"target_id":13,"strength":0.5},{"source_id":9,"target_id":1,"strength":0.5},{"source_id":9,"target_id":6,"strength":0.5},{"source_id":9,"target_id":10,"strength":0.5},{"source_id":5,"target_id":12,"strength":0.5},{"source_id":16,"target_id":3,"strength":0.5},{"source_id":1,"target_id":14,"strength":0.5},{"source_id":7,"target_id":4,"strength":0.5},{"source_id":7,"target_id":10,"strength":0.5},{"source_id":5,"target_id":1,"strength":0.5},{"source_id":4,"target_id":12,"strength":0.5},{"source_id":9,"target_id":11,"strength":0.5},{"source_id":16,"target_id":2,"strength":0.5},{"source_id":7,"target_id":16,"strength":0.5},{"source_id":3,"target_id":11,"strength":0.5},{"source_id":4,"target_id":14,"strength":0.5},{"source_id":3,"target_id":14,"strength":0.5}
+    ],
+    "clusters": [
+      {"cluster":1,"label":"宗教與祭祀"},{"cluster":2,"label":"親屬與繼承"},{"cluster":3,"label":"生計與遷徙"},{"cluster":4,"label":"村政與公共空間"}
+    ]
+  },
+  "config": {"parameters": {"scale": 1.1, "curved_links": false}},
+  "info": {"title": "T03 下嶺皮村 (Ha Ling Pei) 詞語共現網絡", "description": "依 下嶺皮村.txt 人工轉錄文本；3 keywords：原居民、大王爺、侯王廟；5 collocates：侯王＋神位、大王爺＋神位、兒子＋滿月、擺酒＋滿月、伯公＋地主"}
+}

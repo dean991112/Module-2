@@ -1,0 +1,30 @@
+{
+  "network": {
+    "items": [
+      {"id":1,"label":"莫家村","x":-1.0182,"y":0.1029,"cluster":4,"weights":{"Occurrences":33},"description":"莫家村｜出現 33 次"},
+      {"id":2,"label":"村長","x":-1.6987,"y":0.3339,"cluster":4,"weights":{"Occurrences":22},"description":"莫家村｜出現 22 次"},
+      {"id":3,"label":"分家","x":1.5818,"y":0.1029,"cluster":2,"weights":{"Occurrences":22},"description":"莫家村｜出現 22 次"},
+      {"id":4,"label":"兒子","x":1.4652,"y":0.4931,"cluster":2,"weights":{"Occurrences":18},"description":"莫家村｜出現 18 次"},
+      {"id":5,"label":"祠堂","x":0.2818,"y":1.4029,"cluster":1,"weights":{"Occurrences":14},"description":"莫家村｜出現 14 次"},
+      {"id":6,"label":"祭祖","x":-0.0186,"y":1.8197,"cluster":1,"weights":{"Occurrences":13},"description":"莫家村｜出現 13 次"},
+      {"id":7,"label":"女兒","x":0.8979,"y":0.6212,"cluster":2,"weights":{"Occurrences":13},"description":"莫家村｜出現 13 次"},
+      {"id":8,"label":"上香","x":-0.7115,"y":1.5033,"cluster":1,"weights":{"Occurrences":11},"description":"莫家村｜出現 11 次"},
+      {"id":9,"label":"結婚","x":1.0015,"y":0.0296,"cluster":2,"weights":{"Occurrences":10},"description":"莫家村｜出現 10 次"},
+      {"id":10,"label":"女婿","x":0.9373,"y":-0.3726,"cluster":2,"weights":{"Occurrences":10},"description":"莫家村｜出現 10 次"},
+      {"id":11,"label":"太公","x":-0.1675,"y":1.0511,"cluster":1,"weights":{"Occurrences":10},"description":"莫家村｜出現 10 次"},
+      {"id":12,"label":"遺產","x":1.3927,"y":-0.7342,"cluster":2,"weights":{"Occurrences":9},"description":"莫家村｜出現 9 次"},
+      {"id":13,"label":"炮會","x":0.3205,"y":0.8905,"cluster":1,"weights":{"Occurrences":7},"description":"莫家村｜出現 7 次"},
+      {"id":14,"label":"過繼","x":1.5561,"y":-0.1562,"cluster":2,"weights":{"Occurrences":6},"description":"莫家村｜出現 6 次"},
+      {"id":15,"label":"東涌","x":0.2818,"y":-1.1971,"cluster":3,"weights":{"Occurrences":6},"description":"莫家村｜出現 6 次"},
+      {"id":16,"label":"石榴埔","x":-1.4278,"y":-0.7289,"cluster":4,"weights":{"Occurrences":6},"description":"莫家村｜出現 6 次"}
+    ],
+    "links": [
+      {"source_id":2,"target_id":1,"strength":12.0},{"source_id":11,"target_id":6,"strength":8.5},{"source_id":3,"target_id":2,"strength":7.5},{"source_id":4,"target_id":7,"strength":6.5},{"source_id":4,"target_id":1,"strength":6.5},{"source_id":8,"target_id":11,"strength":6.0},{"source_id":13,"target_id":1,"strength":6.0},{"source_id":2,"target_id":6,"strength":6.0},{"source_id":3,"target_id":12,"strength":5.5},{"source_id":7,"target_id":10,"strength":5.0},{"source_id":4,"target_id":12,"strength":4.5},{"source_id":4,"target_id":11,"strength":4.0},{"source_id":4,"target_id":3,"strength":4.0},{"source_id":8,"target_id":6,"strength":4.0},{"source_id":14,"target_id":12,"strength":4.0},{"source_id":6,"target_id":1,"strength":3.0},{"source_id":2,"target_id":9,"strength":3.0},{"source_id":4,"target_id":9,"strength":3.0},{"source_id":7,"target_id":9,"strength":2.5},{"source_id":7,"target_id":12,"strength":2.5},{"source_id":1,"target_id":12,"strength":2.5},{"source_id":13,"target_id":6,"strength":2.5},{"source_id":2,"target_id":13,"strength":2.5},{"source_id":11,"target_id":1,"strength":2.5},{"source_id":11,"target_id":5,"strength":2.5},{"source_id":4,"target_id":2,"strength":2.5},{"source_id":8,"target_id":12,"strength":2.0},{"source_id":3,"target_id":9,"strength":2.0},{"source_id":15,"target_id":1,"strength":2.0},{"source_id":11,"target_id":2,"strength":2.0},{"source_id":8,"target_id":2,"strength":2.0},{"source_id":8,"target_id":5,"strength":2.0},{"source_id":5,"target_id":9,"strength":2.0},{"source_id":8,"target_id":9,"strength":2.0},{"source_id":5,"target_id":1,"strength":2.0},{"source_id":4,"target_id":5,"strength":2.0},{"source_id":3,"target_id":7,"strength":2.0},{"source_id":2,"target_id":12,"strength":2.0},{"source_id":2,"target_id":14,"strength":2.0},{"source_id":3,"target_id":14,"strength":2.0},{"source_id":3,"target_id":6,"strength":2.0},{"source_id":7,"target_id":6,"strength":2.0},{"source_id":10,"target_id":15,"strength":2.0},{"source_id":4,"target_id":14,"strength":2.0},{"source_id":6,"target_id":9,"strength":2.0},{"source_id":7,"target_id":1,"strength":1.5},{"source_id":2,"target_id":5,"strength":1.5},{"source_id":13,"target_id":9,"strength":1.0},{"source_id":9,"target_id":1,"strength":1.0},{"source_id":3,"target_id":1,"strength":1.0},{"source_id":3,"target_id":16,"strength":0.5},{"source_id":4,"target_id":16,"strength":0.5},{"source_id":7,"target_id":16,"strength":0.5},{"source_id":1,"target_id":14,"strength":0.5},{"source_id":8,"target_id":13,"strength":0.5},{"source_id":5,"target_id":6,"strength":0.5},{"source_id":11,"target_id":9,"strength":0.5},{"source_id":7,"target_id":2,"strength":0.5},{"source_id":7,"target_id":14,"strength":0.5},{"source_id":3,"target_id":13,"strength":0.5},{"source_id":10,"target_id":16,"strength":0.5}
+    ],
+    "clusters": [
+      {"cluster":1,"label":"宗教與祭祀"},{"cluster":2,"label":"親屬與繼承"},{"cluster":3,"label":"生計與遷徙"},{"cluster":4,"label":"村政與公共空間"}
+    ]
+  },
+  "config": {"parameters": {"scale": 1.1, "curved_links": false}},
+  "info": {"title": "T03 莫家村 (Mok Ka) 詞語共現網絡", "description": "依 莫家村.txt 人工轉錄文本；3 keywords：分家、祭祖、女婿；5 collocates：太公＋祭祖、分家＋村長、分家＋遺產、女兒＋女婿、上香＋太公"}
+}

@@ -1,0 +1,33 @@
+{
+  "network": {
+    "items": [
+      {"id":1,"label":"兒子","x":1.5818,"y":0.1029,"cluster":2,"weights":{"Occurrences":37},"description":"上嶺皮村｜出現 37 次"},
+      {"id":2,"label":"神位","x":0.2818,"y":1.4029,"cluster":1,"weights":{"Occurrences":34},"description":"上嶺皮村｜出現 34 次"},
+      {"id":3,"label":"東涌","x":0.2818,"y":-1.1971,"cluster":3,"weights":{"Occurrences":32},"description":"上嶺皮村｜出現 32 次"},
+      {"id":4,"label":"侯王","x":0.1652,"y":1.7931,"cluster":1,"weights":{"Occurrences":20},"description":"上嶺皮村｜出現 20 次"},
+      {"id":5,"label":"祖先","x":-0.4021,"y":1.9212,"cluster":1,"weights":{"Occurrences":20},"description":"上嶺皮村｜出現 20 次"},
+      {"id":6,"label":"過繼","x":1.5193,"y":0.4715,"cluster":2,"weights":{"Occurrences":19},"description":"上嶺皮村｜出現 19 次"},
+      {"id":7,"label":"上嶺皮","x":-1.0182,"y":0.1029,"cluster":4,"weights":{"Occurrences":19},"description":"上嶺皮村｜出現 19 次"},
+      {"id":8,"label":"上香","x":-0.2985,"y":1.3296,"cluster":1,"weights":{"Occurrences":17},"description":"上嶺皮村｜出現 17 次"},
+      {"id":9,"label":"男孫","x":1.0463,"y":0.6951,"cluster":2,"weights":{"Occurrences":17},"description":"上嶺皮村｜出現 17 次"},
+      {"id":10,"label":"女兒","x":1.028,"y":0.1265,"cluster":2,"weights":{"Occurrences":17},"description":"上嶺皮村｜出現 17 次"},
+      {"id":11,"label":"媳婦","x":0.8115,"y":-0.1783,"cluster":2,"weights":{"Occurrences":15},"description":"上嶺皮村｜出現 15 次"},
+      {"id":12,"label":"結婚","x":0.9879,"y":-0.671,"cluster":2,"weights":{"Occurrences":13},"description":"上嶺皮村｜出現 13 次"},
+      {"id":13,"label":"遺產","x":1.4029,"y":-0.2818,"cluster":2,"weights":{"Occurrences":13},"description":"上嶺皮村｜出現 13 次"},
+      {"id":14,"label":"香港","x":-0.4885,"y":-1.4783,"cluster":3,"weights":{"Occurrences":10},"description":"上嶺皮村｜出現 10 次"},
+      {"id":15,"label":"地主","x":-0.3627,"y":0.9274,"cluster":1,"weights":{"Occurrences":10},"description":"上嶺皮村｜出現 10 次"},
+      {"id":16,"label":"侯王廟","x":0.0927,"y":0.5658,"cluster":1,"weights":{"Occurrences":10},"description":"上嶺皮村｜出現 10 次"},
+      {"id":17,"label":"群英堂","x":-1.7885,"y":-0.1783,"cluster":4,"weights":{"Occurrences":10},"description":"上嶺皮村｜出現 10 次"},
+      {"id":18,"label":"擺酒","x":1.7715,"y":-0.2193,"cluster":2,"weights":{"Occurrences":9},"description":"上嶺皮村｜出現 9 次"},
+      {"id":19,"label":"問杯","x":0.2561,"y":1.1438,"cluster":1,"weights":{"Occurrences":9},"description":"上嶺皮村｜出現 9 次"}
+    ],
+    "links": [
+      {"source_id":5,"target_id":2,"strength":12.5},{"source_id":8,"target_id":2,"strength":12.0},{"source_id":8,"target_id":5,"strength":11.0},{"source_id":1,"target_id":3,"strength":10.5},{"source_id":1,"target_id":6,"strength":10.5},{"source_id":15,"target_id":5,"strength":10.5},{"source_id":15,"target_id":2,"strength":8.5},{"source_id":1,"target_id":13,"strength":8.5},{"source_id":4,"target_id":16,"strength":8.0},{"source_id":3,"target_id":14,"strength":8.0},{"source_id":1,"target_id":11,"strength":8.0},{"source_id":18,"target_id":12,"strength":8.0},{"source_id":10,"target_id":13,"strength":7.5},{"source_id":4,"target_id":2,"strength":7.0},{"source_id":1,"target_id":10,"strength":6.5},{"source_id":8,"target_id":15,"strength":6.0},{"source_id":7,"target_id":17,"strength":6.0},{"source_id":1,"target_id":9,"strength":5.5},{"source_id":8,"target_id":4,"strength":5.5},{"source_id":7,"target_id":5,"strength":5.0},{"source_id":11,"target_id":9,"strength":4.5},{"source_id":3,"target_id":9,"strength":4.5},{"source_id":10,"target_id":12,"strength":4.0},{"source_id":10,"target_id":3,"strength":4.0},{"source_id":8,"target_id":11,"strength":4.0},{"source_id":1,"target_id":18,"strength":4.0},{"source_id":8,"target_id":16,"strength":4.0},{"source_id":4,"target_id":3,"strength":4.0},{"source_id":5,"target_id":17,"strength":4.0},{"source_id":12,"target_id":17,"strength":4.0},{"source_id":18,"target_id":17,"strength":4.0},{"source_id":1,"target_id":12,"strength":3.5},{"source_id":18,"target_id":3,"strength":3.5},{"source_id":3,"target_id":12,"strength":3.5},{"source_id":1,"target_id":14,"strength":3.0},{"source_id":4,"target_id":5,"strength":3.0},{"source_id":5,"target_id":13,"strength":3.0},{"source_id":1,"target_id":5,"strength":3.0},{"source_id":10,"target_id":14,"strength":2.5},{"source_id":2,"target_id":17,"strength":2.5},{"source_id":16,"target_id":3,"strength":2.5},{"source_id":10,"target_id":5,"strength":2.5},{"source_id":5,"target_id":12,"strength":2.5},{"source_id":7,"target_id":13,"strength":2.5},{"source_id":11,"target_id":14,"strength":2.0},{"source_id":3,"target_id":5,"strength":2.0},{"source_id":11,"target_id":12,"strength":2.0},{"source_id":11,"target_id":18,"strength":2.0},{"source_id":7,"target_id":6,"strength":2.0},{"source_id":16,"target_id":11,"strength":2.0},{"source_id":4,"target_id":11,"strength":2.0},{"source_id":4,"target_id":10,"strength":2.0},{"source_id":3,"target_id":6,"strength":2.0},{"source_id":3,"target_id":2,"strength":2.0},{"source_id":16,"target_id":2,"strength":2.0},{"source_id":12,"target_id":13,"strength":2.0},{"source_id":3,"target_id":17,"strength":2.0},{"source_id":7,"target_id":1,"strength":2.0},{"source_id":7,"target_id":3,"strength":2.0},{"source_id":7,"target_id":8,"strength":1.5},{"source_id":11,"target_id":3,"strength":1.0},{"source_id":4,"target_id":15,"strength":1.0},{"source_id":7,"target_id":4,"strength":1.0},{"source_id":8,"target_id":17,"strength":1.0},{"source_id":7,"target_id":14,"strength":0.5},{"source_id":7,"target_id":9,"strength":0.5},{"source_id":10,"target_id":9,"strength":0.5},{"source_id":12,"target_id":14,"strength":0.5},{"source_id":9,"target_id":12,"strength":0.5},{"source_id":18,"target_id":9,"strength":0.5},{"source_id":11,"target_id":2,"strength":0.5},{"source_id":7,"target_id":11,"strength":0.5},{"source_id":7,"target_id":16,"strength":0.5},{"source_id":16,"target_id":12,"strength":0.5},{"source_id":7,"target_id":2,"strength":0.5},{"source_id":7,"target_id":12,"strength":0.5},{"source_id":7,"target_id":18,"strength":0.5},{"source_id":2,"target_id":12,"strength":0.5},{"source_id":18,"target_id":2,"strength":0.5},{"source_id":18,"target_id":5,"strength":0.5},{"source_id":4,"target_id":19,"strength":0.5},{"source_id":1,"target_id":17,"strength":0.5}
+    ],
+    "clusters": [
+      {"cluster":1,"label":"宗教與祭祀"},{"cluster":2,"label":"親屬與繼承"},{"cluster":3,"label":"生計與遷徙"},{"cluster":4,"label":"村政與公共空間"}
+    ]
+  },
+  "config": {"parameters": {"scale": 1.1, "curved_links": false}},
+  "info": {"title": "T03 上嶺皮村 (Sheung Ling Pei) 詞語共現網絡", "description": "依 上嶺皮村.txt 人工轉錄文本；3 keywords：過繼、群英堂、問杯；5 collocates：祖先＋神位、兒子＋過繼、擺酒＋結婚、侯王＋侯王廟、兒子＋遺產"}
+}

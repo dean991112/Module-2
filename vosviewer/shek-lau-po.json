@@ -1,0 +1,28 @@
+{
+  "network": {
+    "items": [
+      {"id":1,"label":"石榴埔","x":-1.0182,"y":0.1029,"cluster":4,"weights":{"Occurrences":17},"description":"石榴埔｜出現 17 次"},
+      {"id":2,"label":"東涌","x":0.2818,"y":-1.1971,"cluster":3,"weights":{"Occurrences":9},"description":"石榴埔｜出現 9 次"},
+      {"id":3,"label":"兒子","x":1.5818,"y":0.1029,"cluster":2,"weights":{"Occurrences":7},"description":"石榴埔｜出現 7 次"},
+      {"id":4,"label":"侯王","x":0.2818,"y":1.4029,"cluster":1,"weights":{"Occurrences":7},"description":"石榴埔｜出現 7 次"},
+      {"id":5,"label":"妖精","x":0.1652,"y":-0.8069,"cluster":3,"weights":{"Occurrences":7},"description":"石榴埔｜出現 7 次"},
+      {"id":6,"label":"美國","x":-0.4021,"y":-0.6788,"cluster":3,"weights":{"Occurrences":6},"description":"石榴埔｜出現 6 次"},
+      {"id":7,"label":"祠堂","x":-0.0186,"y":1.8197,"cluster":1,"weights":{"Occurrences":6},"description":"石榴埔｜出現 6 次"},
+      {"id":8,"label":"祖先","x":-0.7115,"y":1.5033,"cluster":1,"weights":{"Occurrences":5},"description":"石榴埔｜出現 5 次"},
+      {"id":9,"label":"香港","x":-0.2985,"y":-1.2704,"cluster":3,"weights":{"Occurrences":4},"description":"石榴埔｜出現 4 次"},
+      {"id":10,"label":"移民","x":-0.3627,"y":-1.6726,"cluster":3,"weights":{"Occurrences":4},"description":"石榴埔｜出現 4 次"},
+      {"id":11,"label":"老人津貼","x":0.0927,"y":-2.0342,"cluster":3,"weights":{"Occurrences":3},"description":"石榴埔｜出現 3 次"},
+      {"id":12,"label":"還神","x":-0.1675,"y":1.0511,"cluster":1,"weights":{"Occurrences":3},"description":"石榴埔｜出現 3 次"},
+      {"id":13,"label":"伯公","x":0.3205,"y":0.8905,"cluster":1,"weights":{"Occurrences":3},"description":"石榴埔｜出現 3 次"},
+      {"id":14,"label":"法術","x":0.2561,"y":-1.4562,"cluster":3,"weights":{"Occurrences":2},"description":"石榴埔｜出現 2 次"}
+    ],
+    "links": [
+      {"source_id":1,"target_id":7,"strength":6.0},{"source_id":13,"target_id":1,"strength":6.0},{"source_id":13,"target_id":7,"strength":6.0},{"source_id":10,"target_id":6,"strength":6.0},{"source_id":4,"target_id":1,"strength":3.0},{"source_id":2,"target_id":6,"strength":3.0},{"source_id":8,"target_id":7,"strength":2.5},{"source_id":3,"target_id":11,"strength":2.5},{"source_id":5,"target_id":14,"strength":2.5},{"source_id":5,"target_id":10,"strength":2.5},{"source_id":5,"target_id":6,"strength":2.5},{"source_id":2,"target_id":10,"strength":2.5},{"source_id":13,"target_id":12,"strength":2.0},{"source_id":1,"target_id":12,"strength":2.0},{"source_id":7,"target_id":12,"strength":2.0},{"source_id":5,"target_id":2,"strength":2.0},{"source_id":3,"target_id":10,"strength":2.0},{"source_id":3,"target_id":6,"strength":2.0},{"source_id":4,"target_id":8,"strength":2.0},{"source_id":3,"target_id":1,"strength":1.5},{"source_id":1,"target_id":8,"strength":1.0},{"source_id":2,"target_id":9,"strength":0.5},{"source_id":3,"target_id":7,"strength":0.5},{"source_id":3,"target_id":8,"strength":0.5},{"source_id":11,"target_id":12,"strength":0.5},{"source_id":3,"target_id":12,"strength":0.5},{"source_id":1,"target_id":11,"strength":0.5},{"source_id":2,"target_id":1,"strength":0.5},{"source_id":13,"target_id":8,"strength":0.5},{"source_id":13,"target_id":4,"strength":0.5},{"source_id":4,"target_id":7,"strength":0.5},{"source_id":3,"target_id":5,"strength":0.5},{"source_id":1,"target_id":10,"strength":0.5},{"source_id":1,"target_id":6,"strength":0.5},{"source_id":4,"target_id":3,"strength":0.5}
+    ],
+    "clusters": [
+      {"cluster":1,"label":"宗教與祭祀"},{"cluster":2,"label":"親屬與繼承"},{"cluster":3,"label":"生計與遷徙"},{"cluster":4,"label":"村政與公共空間"}
+    ]
+  },
+  "config": {"parameters": {"scale": 1.1, "curved_links": false}},
+  "info": {"title": "T03 石榴埔 (Shek Lau Po) 詞語共現網絡", "description": "依 石榴埔.txt 人工轉錄文本；3 keywords：妖精、移民、法術；5 collocates：伯公＋祠堂、妖精＋法術、妖精＋移民、兒子＋老人津貼、祠堂＋還神"}
+}

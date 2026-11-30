@@ -1,0 +1,25 @@
+{
+  "network": {
+    "items": [
+      {"id":1,"label":"神位","x":0.2818,"y":1.4029,"cluster":1,"weights":{"Occurrences":13},"description":"龍井頭村｜出現 13 次"},
+      {"id":2,"label":"屋企人","x":1.5818,"y":0.1029,"cluster":2,"weights":{"Occurrences":9},"description":"龍井頭村｜出現 9 次"},
+      {"id":3,"label":"分家","x":1.1217,"y":0.4885,"cluster":2,"weights":{"Occurrences":9},"description":"龍井頭村｜出現 9 次"},
+      {"id":4,"label":"侯王","x":0.0898,"y":1.8122,"cluster":1,"weights":{"Occurrences":7},"description":"龍井頭村｜出現 7 次"},
+      {"id":5,"label":"兒子","x":0.6049,"y":-0.2537,"cluster":2,"weights":{"Occurrences":6},"description":"龍井頭村｜出現 6 次"},
+      {"id":6,"label":"作福","x":-0.5673,"y":1.7751,"cluster":1,"weights":{"Occurrences":4},"description":"龍井頭村｜出現 4 次"},
+      {"id":7,"label":"侯王廟","x":-0.2818,"y":1.1971,"cluster":1,"weights":{"Occurrences":4},"description":"龍井頭村｜出現 4 次"},
+      {"id":8,"label":"龍井頭","x":-1.0182,"y":0.1029,"cluster":4,"weights":{"Occurrences":4},"description":"龍井頭村｜出現 4 次"},
+      {"id":9,"label":"灶君","x":-0.0898,"y":0.7878,"cluster":1,"weights":{"Occurrences":3},"description":"龍井頭村｜出現 3 次"},
+      {"id":10,"label":"地主","x":0.5673,"y":0.8249,"cluster":1,"weights":{"Occurrences":2},"description":"龍井頭村｜出現 2 次"},
+      {"id":11,"label":"血緣","x":1.4029,"y":-0.2818,"cluster":2,"weights":{"Occurrences":1},"description":"龍井頭村｜出現 1 次"}
+    ],
+    "links": [
+      {"source_id":5,"target_id":3,"strength":6.0},{"source_id":4,"target_id":1,"strength":6.0},{"source_id":4,"target_id":7,"strength":6.0},{"source_id":10,"target_id":1,"strength":4.0},{"source_id":9,"target_id":1,"strength":4.0},{"source_id":10,"target_id":9,"strength":4.0},{"source_id":6,"target_id":4,"strength":3.5},{"source_id":6,"target_id":7,"strength":2.5},{"source_id":2,"target_id":11,"strength":2.0},{"source_id":4,"target_id":10,"strength":2.0},{"source_id":4,"target_id":9,"strength":2.0},{"source_id":1,"target_id":8,"strength":2.0},{"source_id":7,"target_id":1,"strength":2.0},{"source_id":2,"target_id":8,"strength":1.0},{"source_id":3,"target_id":2,"strength":0.5}
+    ],
+    "clusters": [
+      {"cluster":1,"label":"宗教與祭祀"},{"cluster":2,"label":"親屬與繼承"},{"cluster":3,"label":"生計與遷徙"},{"cluster":4,"label":"村政與公共空間"}
+    ]
+  },
+  "config": {"parameters": {"scale": 1.1, "curved_links": false}},
+  "info": {"title": "T03 龍井頭村 (Lung Tseng Tau) 詞語共現網絡", "description": "依 龍井頭村.txt 人工轉錄文本；3 keywords：屋企人、作福、灶君；5 collocates：兒子＋分家、侯王＋侯王廟、地主＋灶君、作福＋侯王、屋企人＋血緣"}
+}

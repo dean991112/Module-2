@@ -1,0 +1,213 @@
+{
+  "type": "FeatureCollection",
+  "name": "T03 interview villages (WGS84, 東涌) — 9 points incl. 東涌康樂中心 (approx.)",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.937143,
+          22.278256
+        ]
+      },
+      "properties": {
+        "file": "D02",
+        "village_cn": "上嶺皮村",
+        "village_en": "Sheung Ling Pei",
+        "confidence": "高",
+        "source": "DBpedia/Wikidata Q112723776 (georss 22.278256,113.937143)",
+        "crosscheck": "中文维基同值；騰訊「嶺皮村」(22.5126,114.1825)在北區，同名誤配已排除",
+        "note": "受访者郑满洪（1968年起村长）、何伯、何金娣、李老太；群英堂在村内",
+        "keywords": "過繼、群英堂、問杯",
+        "collocates": "祖先＋神位；兒子＋過繼；擺酒＋結婚；侯王＋侯王廟；兒子＋遺產",
+        "vosviewer_url": "https://app.vosviewer.com/?json=https%3A%2F%2Ft03-village-vosviewer.app.workbuddy.host%2Fsheung-ling-pei.json%3Fsharecode%3DT3A5QUF5K2&simple_ui=true",
+        "theme": "繼嗣與雜姓公堂：過繼、入贅、丁屋原居民權益；群英堂取代祠堂；侯王誕問杯"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.935219,
+          22.277891
+        ]
+      },
+      "properties": {
+        "file": "D03",
+        "village_cn": "下嶺皮村",
+        "village_en": "Ha Ling Pei",
+        "confidence": "高",
+        "source": "中文维基 22°16′40″N 113°56′07″E",
+        "crosscheck": "Mindat 22.27789,113.93496（差约25m）；上与上嶺皮相邻",
+        "note": "受访者孔吉祥、孔伯、馮嬌、張美拉等；福記號在此",
+        "keywords": "原居民、大王爺、侯王廟",
+        "collocates": "侯王＋神位；大王爺＋神位；兒子＋滿月；擺酒＋滿月；伯公＋地主",
+        "vosviewer_url": "https://app.vosviewer.com/?json=https%3A%2F%2Ft03-village-vosviewer.app.workbuddy.host%2Fha-ling-pei.json%3Fsharecode%3DT3A5QUF5K2&simple_ui=true",
+        "theme": "原居民身分與村口神位：丁屋／收地賠償、大王爺、侯王廟神功戲；滿月回村請酒"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.934203,
+          22.276905
+        ]
+      },
+      "properties": {
+        "file": "D04",
+        "village_cn": "黃家圍",
+        "village_en": "Wong Ka Wai (Tung Chung)",
+        "confidence": "高",
+        "source": "DBpedia/Wikidata (georss 22.276905,113.934203)",
+        "crosscheck": "騰訊同名點在屯門(22.3971,113.9840)已排除；與龍井頭共用居民代表選區，兩點幾近重疊",
+        "note": "受访者黃偉民、黃樹根、黃結林（兼龍井頭村長）等；全村姓黃",
+        "keywords": "神位、耕種、問杯",
+        "collocates": "祖先＋神位；侯王＋問杯；兒子＋過繼；分家＋女兒；伯公＋大王爺",
+        "vosviewer_url": "https://app.vosviewer.com/?json=https%3A%2F%2Ft03-village-vosviewer.app.workbuddy.host%2Fwong-ka-wai.json%3Fsharecode%3DT3A5QUF5K2&simple_ui=true",
+        "theme": "宗教設施普查（神位 40 次）、圍村與水利耕種；侯王誕擲杯、女兒無分"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.926975,
+          22.273901
+        ]
+      },
+      "properties": {
+        "file": "D05",
+        "village_cn": "藍輋村",
+        "village_en": "Lam Che",
+        "confidence": "高",
+        "source": "DBpedia/Wikidata (georss 22.273901,113.926975)",
+        "crosscheck": "HAD 2023 作「藍輋及稔園」；族群为客家人四户全姓李",
+        "note": "D05 标题括注「岭背村」，是否上/下岭皮另一写法待核；坐标点本身可靠",
+        "keywords": "",
+        "collocates": "",
+        "vosviewer_url": "",
+        "theme": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.93084,
+          22.2728
+        ]
+      },
+      "properties": {
+        "file": "D06",
+        "village_cn": "石榴埔村",
+        "village_en": "Shek Lau Po",
+        "confidence": "高",
+        "source": "Mindat/GeoNames 22°16′22″N 113°55′51″E",
+        "crosscheck": "Grokipedia 22.27278,113.93083 一致；騰訊 22.2709,113.9353 為 GCJ-02 偏移已排除",
+        "note": "受访者罗际群、罗张氏、罗锦辉、余锦辉、郭婆婆等；分上村/下村，罗豫章祠",
+        "keywords": "妖精、移民、法術",
+        "collocates": "伯公＋祠堂；妖精＋法術；妖精＋移民；兒子＋老人津貼；祠堂＋還神",
+        "vosviewer_url": "https://app.vosviewer.com/?json=https%3A%2F%2Ft03-village-vosviewer.app.workbuddy.host%2Fshek-lau-po.json%3Fsharecode%3DT3A5QUF5K2&simple_ui=true",
+        "theme": "巫術指控與外遷：妖精施法致眼疾、移民美國；另記伯公／祠堂酬神、老人津貼"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.929061,
+          22.270544
+        ]
+      },
+      "properties": {
+        "file": "D08",
+        "village_cn": "莫家村",
+        "village_en": "Mok Ka",
+        "confidence": "高",
+        "source": "英文维基/DBpedia 22°16′14″N 113°55′45″E",
+        "crosscheck": "HAD 1922 村圖 t-tc-13 印证",
+        "note": "受访者莫树龄（村长）及其家人、吴嬸、黄火兰等；单姓莫，莫裕生堂",
+        "keywords": "分家、祭祖、女婿",
+        "collocates": "太公＋祭祖；分家＋村長；分家＋遺產；女兒＋女婿；上香＋太公",
+        "vosviewer_url": "https://app.vosviewer.com/?json=https%3A%2F%2Ft03-village-vosviewer.app.workbuddy.host%2Fmok-ka.json%3Fsharecode%3DT3A5QUF5K2&simple_ui=true",
+        "theme": "單姓宗族組織：莫裕生堂、太公祭祖、村長主持分家與遺產、姻親女婿"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.931542,
+          22.271081
+        ]
+      },
+      "properties": {
+        "file": "D09",
+        "village_cn": "石門甲村",
+        "village_en": "Shek Mun Kap",
+        "confidence": "中",
+        "source": "中文维基 22°16′15.89″N 113°55′53.55″E",
+        "crosscheck": "Wikidata Q15940920 作 22.269020,113.931670 (22°16′8.47″N)，与中文维基差约230m",
+        "note": "受访者罗伯、莊朱才（村长）、莊世雄；玄坛古庙（鍾馗）、罗汉寺在村内",
+        "keywords": "鄉事委員會、海員、老人津貼",
+        "collocates": "祠堂＋鄉事委員會；侯王＋鍾馗；侯王＋神功戲；炮會＋祠堂；媳婦＋移民",
+        "vosviewer_url": "https://app.vosviewer.com/?json=https%3A%2F%2Ft03-village-vosviewer.app.workbuddy.host%2Fshek-mun-kap.json%3Fsharecode%3DT3A5QUF5K2&simple_ui=true",
+        "theme": "村政與老年生計：村長任鄉事委員會主席、無祠堂只有村公所；退休海員、老人津貼"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.934175,
+          22.276104
+        ]
+      },
+      "properties": {
+        "file": "D10",
+        "village_cn": "龍井頭村",
+        "village_en": "Lung Tseng Tau",
+        "confidence": "中",
+        "source": "DBpedia/Wikidata Q112837268 (georss 22.276104,113.934175)",
+        "crosscheck": "与黃家圍共用居民代表選區，官方點相差约90m、圖上幾近重叠；村口巴士站实测约 22.2757,113.9338（龍井頭村通道外近28號屋），若要分開兩村可改用此點",
+        "note": "受访者陈老太；全村姓陈同一太公；D04 亦提及此村神位",
+        "keywords": "屋企人、作福、灶君",
+        "collocates": "兒子＋分家；侯王＋侯王廟；地主＋灶君；作福＋侯王；屋企人＋血緣",
+        "vosviewer_url": "https://app.vosviewer.com/?json=https%3A%2F%2Ft03-village-vosviewer.app.workbuddy.host%2Flung-tseng-tau.json%3Fsharecode%3DT3A5QUF5K2&simple_ui=true",
+        "theme": "「屋企人」親屬邊界與分家繼承；侯王廟作福還神、灶君與家中神位"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.930852,
+          22.279875
+        ]
+      },
+      "properties": {
+        "file": "D07",
+        "village_cn": "東涌康樂中心",
+        "village_en": "Tung Chung Recreation Centre (facility, not a village)",
+        "confidence": "低（近似，勿作精確定位）",
+        "keywords": "",
+        "collocates": "",
+        "vosviewer_url": "",
+        "theme": "非村落：東涌康樂中心管理員歐容訪談（入契石門甲、機場收地）；依用戶指定不做 keywords/collocates",
+        "source": "騰訊地圖 POI「東涌區康樂中心」(22.276883,113.935708, GCJ-02)，地址「新界離島區東涌牛凹」；換算 WGS84≈22.279875,113.930852",
+        "crosscheck": "hkaddresses.com 確認「TUNG CHUNG RECREATION CENTRE, ISLANDS DISTRICT」；以石榴埔已核實點驗證 GCJ-02→WGS84 換算（誤差 501m→128m）；「牛凹 Ngau Au」村參考點約 22.276365,113.927551，與本點相距約 515m",
+        "note": "【位置不確定】康樂中心為新市鎮設施、非認可鄉村；Nominatim/Overpass/OSM 官方地名庫均查無此設施獨立坐標，僅能由騰訊 POI 與地址「東涌牛凹」推得近似位置，可能數百米誤差。依作業要求註明不確定性、不憑空編造座標；本點標低可信度。用戶指定保留 GIS 點、不做 keywords/collocates。"
+      }
+    }
+  ]
+}
